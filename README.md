@@ -22,4 +22,4 @@ complement hand-written rules.
 Docker · Linux
 
 **Looking for** a security or backend engineering internship in Germany, starting
-[MONTH YYYY]. Reach me at russab200@gmail.com.
+01.09.2026. Reach me at russab200@gmail.com.
